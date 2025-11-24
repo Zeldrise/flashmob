@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Konsep Flashmob - Modern</title>
+    <style>
+        /* ===== Global Style ===== */
+        :root {
+            --primary: #6C63FF;
+            --secondary: #00C9A7;
+            --light: #f7f9fc;
+            --dark: #1f1f1f;
+            --radius: 16px;
+        }
+
+        body {
+            margin: 0;
+            font-family: "Poppins", sans-serif;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: var(--dark);
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: auto;
+            background: white;
+            padding: 40px;
+            border-radius: var(--radius);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+            animation: fadeIn 0.7s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            border-left: 6px solid var(--secondary);
+            padding-left: 15px;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            color: var(--primary);
+        }
+
+        p {
+            font-size: 1.1rem;
+            line-height: 1.7;
+        }
+
+        /* ===== Media Styling ===== */
+        .image-container {
+            text-align: center;
+            margin: 25px 0;
+        }
+
+        img {
+            width: 100%;
+            max-width: 420px;
+            border-radius: var(--radius);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+            transition: 0.3s;
+        }
+
+        img:hover {
+            transform: scale(1.05);
+        }
+
+        audio {
+            width: 100%;
+            max-width: 450px;
+        }
+
+        /* ===== List Styling ===== */
+        ol {
+            padding-left: 20px;
+        }
+
+        li {
+            background: var(--light);
+            margin-bottom: 25px;
+            padding: 20px;
+            border-radius: var(--radius);
+            border-left: 6px solid var(--primary);
+            transition: 0.3s;
+        }
+
+        li:hover {
+            background: #eef2f7;
+            transform: translateX(5px);
+        }
+
+        .media-row {
+            display: flex;
+            gap: 25px;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        .media-row img, .media-row audio {
+            flex: 1;
+            min-width: 220px;
+        }
+
+        /* ===== Responsive ===== */
+        @media (max-width: 768px) {
+            h1 { font-size: 2.3rem; }
+            h2 { font-size: 1.5rem; }
+            .container { padding: 25px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Konsep Flashmob</h1>
+
+        <div class="section">
+            <h2>Konsep Masuk</h2>
+            <p>Gambaran posisi akhir nantinya:</p>
+            <div class="image-container">
+                <img src="final_position.png" alt="Ilustrasi posisi akhir flashmob">
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Musik yang Digunakan</h2>
+            <audio controls src="Nusantara - The Resonanz Children's Choir.mp3"></audio>
+        </div>
+
+        <div class="section">
+            <h2>Urutan Konsep Memasuki Area Panggung</h2>
+            <ol>
+                <li>
+                    <div class="media-row">
+                        <audio controls src="1.MP3"></audio>
+                        <p>Pada bagian awal, kelompok 1-4 mengikuti alunan musik ini. Posisi masih di backstage.</p>
+                    </div>
+                </li>
+                <li>
+                    <div class="media-row">
+                        <audio controls src="2.MP3"></audio>
+                        <p>Selanjutnya, kelompok 5-7 juga mengikuti alunan musik yang sama.</p>
+                    </div>
+                </li>
+                <li>
+                    <div class="media-row">
+                        <audio controls src="3.MP3"></audio>
+                        <p>Semua kelompok mengikuti musik, tetapi kelompok 5-7 menyaut-saut kata "LILILI".</p>
+                    </div>
+                </li>
+                <li>
+                    <div class="media-row">
+                        <audio controls src="4.MP3"></audio>
+                        <img src="1.png" alt="Ilustrasi kelompok 1 dan 2 masuk panggung">
+                        <p>Kelompok 1 dan 2 masuk ke area panggung menuju posisi yang telah ditetapkan.</p>
+                    </div>
+                </li>
+                <li>
+                    <div class="media-row">
+                        <audio controls src="5.MP3"></audio>
+                        <img src="2.png" alt="Ilustrasi kelompok 3 dan 4 masuk panggung">
+                        <p>Kelompok 3 dan 4 masuk ke area panggung menuju posisi yang telah ditetapkan.</p>
+                    </div>
+                </li>
+                <li>
+                    <div class="media-row">
+                        <audio controls src="6.MP3"></audio>
+                        <p>Kelompok 1-4 bernyanyi bersama.</p>
+                    </div>
+                </li>
+                <li>
+                    <div class="media-row">
+                        <audio controls src="7.MP3"></audio>
+                        <p>Kelompok 5 dan 6 mulai memasuki aula dan memposisikan diri di area tangga.</p>
+                    </div>
+                </li>
+                <li>
+                    <div class="media-row">
+                        <audio controls src="8.MP3"></audio>
+                        <img src="3.png" alt="Ilustrasi kelompok 7 masuk aula">
+                        <p>Kelompok 7 mulai memasuki area aula dan memposisikan diri sesuai konsep.</p>
+                    </div>
+                </li>
+                <li>
+                    <div class="media-row">
+                        <audio controls src="9.MP3"></audio>
+                        <img src="4.png" alt="Ilustrasi PDH Prodi dan FST masuk">
+                        <p>PDH Prodi masuk sambil membawa bendera prodi. Disusul PDH FST.</p>
+                    </div>
+                </li>
+                <li>
+                    <div class="media-row">
+                        <audio controls src="10.MP3"></audio>
+                        <p>Semua bernyanyi bersama-sama.</p>
+                    </div>
+                </li>
+            </ol>
+        </div>
+    </div>
+</body>
+</html>
