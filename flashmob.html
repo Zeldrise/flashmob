@@ -3,128 +3,105 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Konsep Flashmob - Modern</title>
+    <title>Konsep Flashmob</title>
     <style>
-        /* ===== Global Style ===== */
-        :root {
-            --primary: #6C63FF;
-            --secondary: #00C9A7;
-            --light: #f7f9fc;
-            --dark: #1f1f1f;
-            --radius: 16px;
-        }
-
         body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
             margin: 0;
-            font-family: "Poppins", sans-serif;
-            background: linear-gradient(135deg, var(--primary), var(--secondary));
-            color: var(--dark);
-            padding: 40px 20px;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #333;
+            min-height: 100vh;
         }
-
         .container {
             max-width: 1200px;
-            margin: auto;
-            background: white;
-            padding: 40px;
-            border-radius: var(--radius);
-            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
-            animation: fadeIn 0.7s ease;
+            margin: 0 auto;
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
         }
-
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(20px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-
         h1 {
             text-align: center;
-            font-size: 3rem;
-            font-weight: 700;
-            color: var(--primary);
-            margin-bottom: 40px;
+            color: #2c3e50;
+            margin-bottom: 30px;
+            font-size: 2.5em;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
         }
-
         h2 {
-            font-size: 1.8rem;
-            border-left: 6px solid var(--secondary);
-            padding-left: 15px;
-            margin-top: 40px;
+            color: #34495e;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 10px;
             margin-bottom: 20px;
-            color: var(--primary);
+            font-size: 1.8em;
         }
-
         p {
-            font-size: 1.1rem;
-            line-height: 1.7;
+            margin: 15px 0;
+            font-size: 1.1em;
         }
-
-        /* ===== Media Styling ===== */
         .image-container {
             text-align: center;
-            margin: 25px 0;
+            margin: 20px 0;
         }
-
         img {
+            max-width: 400px;
             width: 100%;
-            max-width: 420px;
-            border-radius: var(--radius);
-            box-shadow: 0 4px 15px rgba(0,0,0,0.15);
-            transition: 0.3s;
+            height: auto;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
         }
-
         img:hover {
             transform: scale(1.05);
         }
-
         audio {
+            margin: 15px 0;
             width: 100%;
-            max-width: 450px;
+            max-width: 400px;
+            border-radius: 5px;
         }
-
-        /* ===== List Styling ===== */
         ol {
-            padding-left: 20px;
+            list-style-type: decimal;
+            padding-left: 30px;
         }
-
         li {
-            background: var(--light);
             margin-bottom: 25px;
             padding: 20px;
-            border-radius: var(--radius);
-            border-left: 6px solid var(--primary);
-            transition: 0.3s;
+            background-color: #f8f9fa;
+            border-left: 5px solid #3498db;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+            animation: slideIn 0.5s ease-out;
         }
-
         li:hover {
-            background: #eef2f7;
+            background-color: #e9ecef;
             transform: translateX(5px);
         }
-
+        @keyframes slideIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .section {
+            margin-bottom: 40px;
+        }
         .media-row {
             display: flex;
-            gap: 25px;
-            flex-wrap: wrap;
             align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
         }
-
-        .media-row img, .media-row audio {
+        .media-row audio, .media-row img {
             flex: 1;
-            min-width: 220px;
-        }
-
-        /* ===== Responsive ===== */
-        @media (max-width: 768px) {
-            h1 { font-size: 2.3rem; }
-            h2 { font-size: 1.5rem; }
-            .container { padding: 25px; }
+            min-width: 200px;
         }
     </style>
 </head>
 <body>
     <div class="container">
         <h1>Konsep Flashmob</h1>
-
+        
         <div class="section">
             <h2>Konsep Masuk</h2>
             <p>Gambaran posisi akhir nantinya:</p>
@@ -132,12 +109,12 @@
                 <img src="final_position.png" alt="Ilustrasi posisi akhir flashmob">
             </div>
         </div>
-
+        
         <div class="section">
             <h2>Musik yang Digunakan</h2>
             <audio controls src="Nusantara - The Resonanz Children's Choir.mp3"></audio>
         </div>
-
+        
         <div class="section">
             <h2>Urutan Konsep Memasuki Area Panggung</h2>
             <ol>
@@ -182,7 +159,7 @@
                 <li>
                     <div class="media-row">
                         <audio controls src="7.MP3"></audio>
-                        <p>Kelompok 5 dan 6 mulai memasuki aula dan memposisikan diri di area tangga.</p>
+                        <p>Saat musik ini dimainkan, kelompok 5 dan 6 mulai memasuki aula dan langsung memposisikan diri di area tangga, dengan setiap anak tangga diisi oleh 3 anak.</p>
                     </div>
                 </li>
                 <li>
@@ -196,7 +173,7 @@
                     <div class="media-row">
                         <audio controls src="9.MP3"></audio>
                         <img src="4.png" alt="Ilustrasi PDH Prodi dan FST masuk">
-                        <p>PDH Prodi masuk sambil membawa bendera prodi. Disusul PDH FST.</p>
+                        <p>PDH Prodi mulai memasuki area dengan berbaris di depan sambil memperlihatkan barang dan bendera prodi masing-masing. Setelah itu, PDH FST masuk, dan PDH Prodi menuju tempat yang telah ditetapkan dalam konsep.</p>
                     </div>
                 </li>
                 <li>
